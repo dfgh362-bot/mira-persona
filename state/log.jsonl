@@ -10559,3 +10559,10 @@
 {"ts": "2026-11-30T17:57:52Z", "kind": "keepalive_ok", "workflows": 5}
 {"ts": "2026-11-30T17:57:52Z", "kind": "health_reported", "status": "healthy", "p": 25, "n": 0, "unposted": 364}
 {"ts": "2026-11-30T17:57:52Z", "kind": "archived", "moved": 0, "older_than_hours": 48.0}
+{"ts": "2026-11-30T21:55:43Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-11-30T21:56:32Z", "kind": "post_skipped", "platform": "bluesky", "reason": "missing credentials"}
+{"ts": "2026-11-30T21:56:32Z", "kind": "post_skipped", "platform": "mastodon", "reason": "missing credentials"}
+{"ts": "2026-11-30T21:56:32Z", "kind": "browser_skip", "platform": "x", "reason": "no cookies"}
+{"ts": "2026-11-30T21:56:32Z", "kind": "browser_skip", "platform": "reddit", "reason": "no cookies"}
+{"ts": "2026-11-30T21:56:32Z", "kind": "browser_skip", "platform": "pinterest", "reason": "no cookies"}
+{"ts": "2026-11-30T21:56:32Z", "kind": "browser_skip", "platform": "fanvue", "reason": "no cookies"}
