@@ -10634,3 +10634,10 @@
 {"ts": "2026-12-03T21:06:05Z", "kind": "escalated_posting", "items": 1, "platforms": "telegram"}
 {"ts": "2026-12-03T21:08:11Z", "kind": "brain", "source": "pollinations", "action": "python scripts/post_telegram.py"}
 {"ts": "2026-12-03T21:08:11Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
+{"ts": "2026-12-04T08:14:05Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-04T08:14:31Z", "kind": "post_skipped", "platform": "bluesky", "reason": "missing credentials"}
+{"ts": "2026-12-04T08:14:31Z", "kind": "post_skipped", "platform": "mastodon", "reason": "missing credentials"}
+{"ts": "2026-12-04T08:14:31Z", "kind": "browser_skip", "platform": "x", "reason": "no cookies"}
+{"ts": "2026-12-04T08:14:31Z", "kind": "browser_skip", "platform": "reddit", "reason": "no cookies"}
+{"ts": "2026-12-04T08:14:31Z", "kind": "browser_skip", "platform": "pinterest", "reason": "no cookies"}
+{"ts": "2026-12-04T08:14:32Z", "kind": "browser_skip", "platform": "fanvue", "reason": "no cookies"}
