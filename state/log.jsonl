@@ -10728,3 +10728,5 @@
 {"ts": "2026-12-05T00:43:56Z", "kind": "video_built", "file": "content/video/mira_clip_20261205_71.mp4", "stills": 4}
 {"ts": "2026-12-05T00:43:58Z", "kind": "voice_batch", "generated": 0, "total": 20}
 {"ts": "2026-12-05T00:43:58Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
+{"ts": "2026-12-05T01:13:20Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-05T01:13:21Z", "kind": "inbox_swept", "address": "demetrisvariable@maxxspace.com", "count": 0}
