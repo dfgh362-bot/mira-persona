@@ -10934,3 +10934,5 @@
 {"ts": "2026-12-07T04:36:49Z", "kind": "lint_ok", "files": 5}
 {"ts": "2026-12-07T04:37:16Z", "kind": "lint_ok", "files": 5}
 {"ts": "2026-12-07T04:37:16Z", "kind": "deadman_fired", "gap_min": 298}
+{"ts": "2026-12-07T04:37:19Z", "kind": "backlog_exec", "id": "T-0080", "rc": 0, "tail": "telegram: dupe blocked"}
+{"ts": "2026-12-07T04:37:19Z", "kind": "escalated_posting", "items": 1, "platforms": "telegram"}
