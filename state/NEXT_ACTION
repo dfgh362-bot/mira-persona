@@ -1,1 +1,1 @@
-python scripts/issues.py --poll locally
+python scripts/post_telegram.py
