@@ -10999,3 +10999,5 @@
 {"ts": "2026-12-08T05:15:10Z", "kind": "escalated_posting", "items": 1, "platforms": "telegram"}
 {"ts": "2026-12-08T05:15:10Z", "kind": "health_reported", "status": "healthy", "p": 25, "n": 0, "unposted": 392}
 {"ts": "2026-12-08T05:15:10Z", "kind": "drift_checked", "cycle": 950, "drifts": 0}
+{"ts": "2026-12-08T05:17:13Z", "kind": "brain", "source": "pollinations", "action": "python scripts/post_telegram.py"}
+{"ts": "2026-12-08T05:17:13Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
