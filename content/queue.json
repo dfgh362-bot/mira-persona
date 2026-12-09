@@ -5938,6 +5938,66 @@
       "status": "captioned",
       "created": "2026-12-08T17:40:15Z",
       "posted_at": null
+    },
+    {
+      "id": "2026-12-09-free-s161840",
+      "tier": "free",
+      "file": "content/free/2026-12-09/mira_free_20261209_279_161840.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2026-12-09/mira_free_20261209_279_161840.jpg",
+      "scene": "walking a Lisbon street at golden hour, denim jacket",
+      "modifier": "quiet expression",
+      "seed": 161840,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, walking a Lisbon street at golden hour, denim jacket, quiet expression",
+      "caption": "golden hour stroll through lisbon, denim jacket keeps it comfortable",
+      "status": "captioned",
+      "created": "2026-12-09T03:12:19Z",
+      "posted_at": null
+    },
+    {
+      "id": "2026-12-09-free-s436570",
+      "tier": "free",
+      "file": "content/free/2026-12-09/mira_free_20261209_280_436570.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2026-12-09/mira_free_20261209_280_436570.jpg",
+      "scene": "sitting on a windowsill with a vintage camera",
+      "modifier": "quiet expression",
+      "seed": 436570,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, sitting on a windowsill with a vintage camera, quiet expression",
+      "caption": "window sill, old camera, and a quiet afternoon",
+      "status": "captioned",
+      "created": "2026-12-09T03:13:20Z",
+      "posted_at": null
+    },
+    {
+      "id": "2026-12-09-paid-s047588",
+      "tier": "paid",
+      "file": "content/paid/2026-12-09/mira_paid_20261209_139_047588.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/paid/2026-12-09/mira_paid_20261209_139_047588.jpg",
+      "scene": "night out, small black dress, neon reflections",
+      "modifier": "half body framing",
+      "seed": 47588,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, night out, small black dress, neon reflections, half body framing",
+      "caption": "neon glow, black dress, another ordinary night out",
+      "status": "captioned",
+      "created": "2026-12-09T03:15:20Z",
+      "posted_at": null
+    },
+    {
+      "id": "2026-12-09-paid-s926949",
+      "tier": "paid",
+      "file": "content/paid/2026-12-09/mira_paid_20261209_140_926949.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/paid/2026-12-09/mira_paid_20261209_140_926949.jpg",
+      "scene": "ferry across the tagus, hair everywhere, laughing",
+      "modifier": "half body framing",
+      "seed": 926949,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, ferry across the tagus, hair everywhere, laughing, half body framing",
+      "caption": "ferry across the tagus, hair everywhere, laughing",
+      "status": "captioned",
+      "created": "2026-12-09T03:16:22Z",
+      "posted_at": null
     }
   ]
 }
