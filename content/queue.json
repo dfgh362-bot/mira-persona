@@ -6268,6 +6268,51 @@
       "status": "captioned",
       "created": "2026-12-12T21:34:33Z",
       "posted_at": null
+    },
+    {
+      "id": "2026-12-13-free-s893547",
+      "tier": "free",
+      "file": "content/free/2026-12-13/mira_free_20261213_293_893547.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2026-12-13/mira_free_20261213_293_893547.jpg",
+      "scene": "gym cooldown, ponytail, sports top",
+      "modifier": "quiet expression",
+      "seed": 893547,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, gym cooldown, ponytail, sports top, quiet expression",
+      "caption": "cooldown complete. ponytail still clocked in.",
+      "status": "captioned",
+      "created": "2026-12-13T20:51:33Z",
+      "posted_at": null
+    },
+    {
+      "id": "2026-12-13-free-s854218",
+      "tier": "free",
+      "file": "content/free/2026-12-13/mira_free_20261213_295_854218.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2026-12-13/mira_free_20261213_295_854218.jpg",
+      "scene": "ferry across the tagus, hair everywhere, laughing",
+      "modifier": "quiet expression",
+      "seed": 854218,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, ferry across the tagus, hair everywhere, laughing, quiet expression",
+      "caption": "who else photographs the sky on the walk home",
+      "status": "captioned",
+      "created": "2026-12-13T20:53:42Z",
+      "posted_at": null
+    },
+    {
+      "id": "2026-12-13-paid-s891074",
+      "tier": "paid",
+      "file": "content/paid/2026-12-13/mira_paid_20261213_147_891074.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/paid/2026-12-13/mira_paid_20261213_147_891074.jpg",
+      "scene": "fire escape, golden light, coffee in hand",
+      "modifier": "half body framing",
+      "seed": 891074,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, fire escape, golden light, coffee in hand, half body framing",
+      "caption": "coffee, fire escape, and the sun pretending it had a plan",
+      "status": "captioned",
+      "created": "2026-12-13T20:55:42Z",
+      "posted_at": null
     }
   ]
 }
