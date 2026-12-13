@@ -11279,3 +11279,10 @@
 {"ts": "2026-12-12T21:38:01Z", "kind": "video_built", "file": "content/video/mira_clip_20261212_80.mp4", "stills": 4}
 {"ts": "2026-12-12T21:38:04Z", "kind": "voice_batch", "generated": 0, "total": 20}
 {"ts": "2026-12-12T21:38:04Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
+{"ts": "2026-12-13T00:50:19Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-13T00:51:05Z", "kind": "post_skipped", "platform": "bluesky", "reason": "missing credentials"}
+{"ts": "2026-12-13T00:51:05Z", "kind": "post_skipped", "platform": "mastodon", "reason": "missing credentials"}
+{"ts": "2026-12-13T00:51:05Z", "kind": "browser_skip", "platform": "x", "reason": "no cookies"}
+{"ts": "2026-12-13T00:51:05Z", "kind": "browser_skip", "platform": "reddit", "reason": "no cookies"}
+{"ts": "2026-12-13T00:51:05Z", "kind": "browser_skip", "platform": "pinterest", "reason": "no cookies"}
+{"ts": "2026-12-13T00:51:05Z", "kind": "browser_skip", "platform": "fanvue", "reason": "no cookies"}
