@@ -1,33 +1,33 @@
 {
-  "checked": "2026-12-14T11:50:38Z",
+  "checked": "2026-12-15T09:16:02Z",
   "stalled": [],
   "workflows": {
     "generate": {
       "state": "active",
-      "last_run": "2026-12-13T20:49:59Z",
-      "age_h": 15.0
+      "last_run": "2026-12-15T00:21:02Z",
+      "age_h": 8.9
     },
     "inbox": {
       "state": "active",
-      "last_run": "2026-12-14T05:26:28Z",
-      "age_h": 6.4
+      "last_run": "2026-12-14T23:10:32Z",
+      "age_h": 10.1
     },
     "keepalive": {
       "state": "active",
-      "last_run": "2026-12-14T11:50:24Z",
+      "last_run": "2026-12-15T09:15:50Z",
       "age_h": 0.0
     },
     "loop": {
       "state": "active",
-      "last_run": "2026-12-13T23:55:53Z",
-      "age_h": 11.9
+      "last_run": "2026-12-14T12:41:18Z",
+      "age_h": 20.6
     },
     "post": {
       "state": "active",
-      "last_run": "2026-12-14T00:27:22Z",
-      "age_h": 11.4
+      "last_run": "2026-12-15T06:02:14Z",
+      "age_h": 3.2
     }
   },
-  "cycle": 960,
-  "cycle_ts": "2026-12-14T11:50:38Z"
+  "cycle": 961,
+  "cycle_ts": "2026-12-15T09:16:02Z"
 }
