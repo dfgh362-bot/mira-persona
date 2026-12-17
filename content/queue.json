@@ -6583,6 +6583,66 @@
       "status": "captioned",
       "created": "2026-12-16T16:44:46Z",
       "posted_at": null
+    },
+    {
+      "id": "2026-12-17-free-s200895",
+      "tier": "free",
+      "file": "content/free/2026-12-17/mira_free_20261217_308_200895.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2026-12-17/mira_free_20261217_308_200895.jpg",
+      "scene": "laundry line between buildings, afternoon",
+      "modifier": "quiet expression",
+      "seed": 200895,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, laundry line between buildings, afternoon, quiet expression",
+      "caption": "this cat owns the bakery now",
+      "status": "captioned",
+      "created": "2026-12-17T12:18:31Z",
+      "posted_at": null
+    },
+    {
+      "id": "2026-12-17-free-s786379",
+      "tier": "free",
+      "file": "content/free/2026-12-17/mira_free_20261217_310_786379.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2026-12-17/mira_free_20261217_310_786379.jpg",
+      "scene": "walking a Lisbon street at golden hour, denim jacket",
+      "modifier": "candid expression",
+      "seed": 786379,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, walking a Lisbon street at golden hour, denim jacket, candid expression",
+      "caption": "lisbon is showing off again",
+      "status": "captioned",
+      "created": "2026-12-17T12:20:29Z",
+      "posted_at": null
+    },
+    {
+      "id": "2026-12-17-paid-s279400",
+      "tier": "paid",
+      "file": "content/paid/2026-12-17/mira_paid_20261217_154_279400.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/paid/2026-12-17/mira_paid_20261217_154_279400.jpg",
+      "scene": "vintage fair, trying on hats",
+      "modifier": "half body framing",
+      "seed": 279400,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, vintage fair, trying on hats, half body framing",
+      "caption": "found the good window seat, not moving",
+      "status": "captioned",
+      "created": "2026-12-17T12:22:35Z",
+      "posted_at": null
+    },
+    {
+      "id": "2026-12-17-paid-s906127",
+      "tier": "paid",
+      "file": "content/paid/2026-12-17/mira_paid_20261217_155_906127.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/paid/2026-12-17/mira_paid_20261217_155_906127.jpg",
+      "scene": "walking a Lisbon street at golden hour, denim jacket",
+      "modifier": "full body framing",
+      "seed": 906127,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, walking a Lisbon street at golden hour, denim jacket, full body framing",
+      "caption": "unwell before 10am, thriving after",
+      "status": "captioned",
+      "created": "2026-12-17T12:23:33Z",
+      "posted_at": null
     }
   ]
 }
