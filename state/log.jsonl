@@ -12296,3 +12296,7 @@
 {"ts": "2026-12-22T13:32:03Z", "kind": "video_built", "file": "content/video/mira_clip_20261222_95.mp4", "stills": 3}
 {"ts": "2026-12-22T13:32:05Z", "kind": "voice_batch", "generated": 0, "total": 20}
 {"ts": "2026-12-22T13:32:05Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
+{"ts": "2026-12-22T15:55:28Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-22T15:55:54Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-22T15:55:56Z", "kind": "issue_opened", "title": "blocked: heartbeat gap 460 min"}
+{"ts": "2026-12-22T15:55:56Z", "kind": "deadman_fired", "gap_min": 460}
