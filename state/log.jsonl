@@ -12353,3 +12353,7 @@
 {"ts": "2026-12-22T22:47:24Z", "kind": "captioned", "id": "2026-12-22-free-s761831", "source": "pool", "caption": "new roll loaded, wish me luck"}
 {"ts": "2026-12-22T22:47:57Z", "kind": "voice_batch", "generated": 0, "total": 20}
 {"ts": "2026-12-22T22:47:57Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
+{"ts": "2026-12-23T01:30:19Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-23T01:30:39Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-23T01:30:40Z", "kind": "issue_opened", "title": "blocked: heartbeat gap 247 min"}
+{"ts": "2026-12-23T01:30:40Z", "kind": "deadman_fired", "gap_min": 247}
