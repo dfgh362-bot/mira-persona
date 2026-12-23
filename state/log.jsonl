@@ -12367,3 +12367,7 @@
 {"ts": "2026-12-23T04:17:32Z", "kind": "keepalive_ok", "workflows": 5}
 {"ts": "2026-12-23T04:17:32Z", "kind": "health_reported", "status": "healthy", "p": 25, "n": 0, "unposted": 501}
 {"ts": "2026-12-23T04:17:32Z", "kind": "archived", "moved": 0, "older_than_hours": 48.0}
+{"ts": "2026-12-23T07:47:29Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-23T07:47:55Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-23T07:47:56Z", "kind": "issue_opened", "title": "blocked: heartbeat gap 374 min"}
+{"ts": "2026-12-23T07:47:56Z", "kind": "deadman_fired", "gap_min": 374}
