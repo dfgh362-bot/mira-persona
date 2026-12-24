@@ -1,11 +1,6 @@
 {
   "cycles": [
     {
-      "c": 799,
-      "cls": "productive",
-      "why": "T-0080 telegram: dupe blocked"
-    },
-    {
       "c": 800,
       "cls": "productive",
       "why": "T-0080 telegram: dupe blocked"
@@ -997,6 +992,11 @@
     },
     {
       "c": 998,
+      "cls": "productive",
+      "why": "T-0080 telegram: dupe blocked"
+    },
+    {
+      "c": 999,
       "cls": "productive",
       "why": "T-0080 telegram: dupe blocked"
     }
