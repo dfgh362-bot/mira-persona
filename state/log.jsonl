@@ -12479,3 +12479,5 @@
 {"ts": "2026-12-24T00:58:44Z", "kind": "deadman_fired", "gap_min": 249}
 {"ts": "2026-12-24T00:58:46Z", "kind": "backlog_exec", "id": "T-0080", "rc": 0, "tail": "telegram: dupe blocked"}
 {"ts": "2026-12-24T00:58:46Z", "kind": "escalated_posting", "items": 1, "platforms": "telegram"}
+{"ts": "2026-12-24T01:02:55Z", "kind": "brain", "source": "fallback", "action": "python scripts/post_telegram.py"}
+{"ts": "2026-12-24T01:02:55Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
