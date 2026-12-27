@@ -12983,3 +12983,5 @@
 {"ts": "2026-12-27T23:07:08Z", "kind": "lint_ok", "files": 5}
 {"ts": "2026-12-27T23:07:09Z", "kind": "issue_opened", "title": "blocked: heartbeat gap 222 min"}
 {"ts": "2026-12-27T23:07:09Z", "kind": "deadman_fired", "gap_min": 222}
+{"ts": "2026-12-27T23:07:11Z", "kind": "backlog_exec", "id": "T-0080", "rc": 0, "tail": "telegram: dupe blocked"}
+{"ts": "2026-12-27T23:07:11Z", "kind": "escalated_posting", "items": 1, "platforms": "telegram"}
