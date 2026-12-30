@@ -13233,3 +13233,6 @@
 {"ts": "2026-12-30T13:45:35Z", "kind": "video_built", "file": "content/video/mira_clip_20261230_109.mp4", "stills": 4}
 {"ts": "2026-12-30T13:45:37Z", "kind": "voice_batch", "generated": 0, "total": 20}
 {"ts": "2026-12-30T13:45:37Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
+{"ts": "2026-12-30T15:30:15Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-30T15:30:38Z", "kind": "lint_ok", "files": 5}
+{"ts": "2026-12-30T15:30:39Z", "kind": "deadman_fired", "gap_min": 479}
