@@ -1,1 +1,1 @@
-Something to take off your plate: I can handle the Bluesky onboarding setup. I'll create the account, grab the app password, and lock it down as an Actions secret so T-0011 clears without you needing 
+python scripts/post_telegram.py
