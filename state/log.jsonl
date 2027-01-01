@@ -13421,3 +13421,7 @@
 {"ts": "2026-12-31T23:14:37Z", "kind": "site_built", "cards": 48, "out": "/home/runner/work/mira-persona/mira-persona/site/index.html", "tier": "R-03 3-tier"}
 {"ts": "2027-01-01T03:06:21Z", "kind": "lint_ok", "files": 5}
 {"ts": "2027-01-01T03:06:21Z", "kind": "inbox_swept", "address": "demetrisvariable@maxxspace.com", "count": 0}
+{"ts": "2027-01-01T03:19:57Z", "kind": "lint_ok", "files": 5}
+{"ts": "2027-01-01T03:20:20Z", "kind": "lint_ok", "files": 5}
+{"ts": "2027-01-01T03:20:21Z", "kind": "issue_opened", "title": "blocked: heartbeat gap 272 min"}
+{"ts": "2027-01-01T03:20:21Z", "kind": "deadman_fired", "gap_min": 272}
