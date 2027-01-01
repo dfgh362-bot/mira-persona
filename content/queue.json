@@ -8833,6 +8833,66 @@
       "status": "captioned",
       "created": "2026-12-31T23:11:20Z",
       "posted_at": null
+    },
+    {
+      "id": "2027-01-01-free-s012844",
+      "tier": "free",
+      "file": "content/free/2027-01-01/mira_free_20270101_417_012844.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2027-01-01/mira_free_20270101_417_012844.jpg",
+      "scene": "gym cooldown, ponytail, sports top",
+      "modifier": "looking at camera",
+      "seed": 12844,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, gym cooldown, ponytail, sports top, looking at camera",
+      "caption": "cooldown complete. ponytail still clocked in.",
+      "status": "captioned",
+      "created": "2027-01-01T14:27:20Z",
+      "posted_at": null
+    },
+    {
+      "id": "2027-01-01-free-s009998",
+      "tier": "free",
+      "file": "content/free/2027-01-01/mira_free_20270101_418_009998.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2027-01-01/mira_free_20270101_418_009998.jpg",
+      "scene": "night out, small black dress, neon reflections",
+      "modifier": "looking at camera",
+      "seed": 9998,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, night out, small black dress, neon reflections, looking at camera",
+      "caption": "small black dress meets neon glow deadpan, warm",
+      "status": "captioned",
+      "created": "2027-01-01T14:28:30Z",
+      "posted_at": null
+    },
+    {
+      "id": "2027-01-01-free-s268927",
+      "tier": "free",
+      "file": "content/free/2027-01-01/mira_free_20270101_420_268927.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/free/2027-01-01/mira_free_20270101_420_268927.jpg",
+      "scene": "morning market, flowers in one hand",
+      "modifier": "looking at camera",
+      "seed": 268927,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, morning market, flowers in one hand, looking at camera",
+      "caption": "coffee in one hand, flowers in the other. priorities remain unclear.",
+      "status": "captioned",
+      "created": "2027-01-01T14:30:38Z",
+      "posted_at": null
+    },
+    {
+      "id": "2027-01-01-paid-s548252",
+      "tier": "paid",
+      "file": "content/paid/2027-01-01/mira_paid_20270101_204_548252.jpg",
+      "cdn": "https://cdn.jsdelivr.net/gh/dfgh362-bot/mira-persona@main/content/paid/2027-01-01/mira_paid_20270101_204_548252.jpg",
+      "scene": "old tram window, warm reflections",
+      "modifier": "sitting relaxed",
+      "seed": 548252,
+      "model": "flux",
+      "prompt": "photo of mira_solis, 24 year old woman, long dark wavy hair, hazel eyes, faint freckles, small mole on left cheek, natural skin texture, 35mm film photo, warm neutral tones, shallow depth of field, soft natural light, old tram window, warm reflections, sitting relaxed",
+      "caption": "warm glass, late afternoon glow",
+      "status": "captioned",
+      "created": "2027-01-01T14:31:40Z",
+      "posted_at": null
     }
   ]
 }
