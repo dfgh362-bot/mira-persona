@@ -6,9 +6,9 @@ status: **healthy**
 - productive: 25
 - noop: 0
 - ratio: n/a (no noop)
-- funnel (v3.2): 583 captioned unposted, oldest 1712.3h (stuck>24h, gen-cap 20)
+- funnel (v3.2): 589 captioned unposted, oldest 1718.1h (stuck>24h, gen-cap 20)
 - quota boost (R-05): none (img_free_day=8, video_day=2)
 - commits today: 1 / 400
 - dependency chain (v3.2 sec.3): cron (external) -> loop run -> deadman -> issue
-- keepalive last check: 2026-12-31T23:00:17Z (state/keepalive.json)
-- generated: 2026-12-31T23:00:17Z
+- keepalive last check: 2027-01-01T04:51:42Z (state/keepalive.json)
+- generated: 2027-01-01T04:51:42Z
